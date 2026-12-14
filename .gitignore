@@ -1,0 +1,4 @@
+.next/
+.yarn/
+imports.generated.js
+node_modules/
